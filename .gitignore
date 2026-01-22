@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Env
+.env
+
+# Logs / history
+chat_history.txt
+chat_sessions.json
+conversations.json
+chats/
